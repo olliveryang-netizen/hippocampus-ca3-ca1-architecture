@@ -1,0 +1,5 @@
+Dataset,Species,Modality,Independent Units,Analysis Role
+Allen Mouse Brain Connectivity Atlas,Mus musculus,AAV anterograde tracing (CCFv3),84 unique donors (56M/28F); 29 primary CA3 donors (22M/7F),Macro-scale CA3→CA1 projection density & normalized volume comparison
+Allen Mouse Brain ISH Atlas,Mus musculus,In situ hybridization (200 µm CCFv3),40 curated genes (105 datasets; 681 CA1 / 418 CA3 voxels in 66 blocks),Dorsoventral transcriptional gradients & spatial block-adjusted coupling
+NCBI GEO GSE283483,Mus musculus,Bulk RNA-seq (0–24 h NE recovery),"136 tissue samples (CA1=45, CA3=46, DG=45) across 11 time points","Region × Time ANOVA, bootstrap AUC, & exploratory CA3–CA1 ODE modeling"
+NCBI GEO GSE29378,Homo sapiens,Illumina HumanHT-12 v3 (GPL6947),63 tissue samples from 33 unique subjects (30 paired CA1+CA3; 31 CA1 with full cov.),Cluster-robust subfield/sex regression & CA1 FOS–PGR/ESR1 co-expression
